@@ -157,7 +157,7 @@ Each solution link opens a readable page with every submitted implementation and
 | [263](https://leetcode.com/problems/ugly-number/) | [Ugly Number](https://suvraneel.github.io/LeetCode/problems/263/#problem-statement) | Easy | [C++](https://suvraneel.github.io/LeetCode/problems/263/#solution-1) |
 | [264](https://leetcode.com/problems/ugly-number-ii/) | [Ugly Number II](https://suvraneel.github.io/LeetCode/problems/264/#problem-statement) | Medium | [Java — minheap](https://suvraneel.github.io/LeetCode/problems/264/#solution-1)<br>[Java](https://suvraneel.github.io/LeetCode/problems/264/#solution-2) |
 | [273](https://leetcode.com/problems/integer-to-english-words/) | [Integer to English Words](https://suvraneel.github.io/LeetCode/problems/273/#problem-statement) | Hard | [Java](https://suvraneel.github.io/LeetCode/problems/273/#solution-1) |
-| [278](https://leetcode.com/problems/first-bad-version/) | [First Bad Version](https://suvraneel.github.io/LeetCode/problems/278/#problem-statement) | Easy | [C++ — alternative 1](https://suvraneel.github.io/LeetCode/problems/278/#solution-1)<br>[C++ — alternative 2](https://suvraneel.github.io/LeetCode/problems/278/#solution-2) |
+| [278](https://leetcode.com/problems/first-bad-version/) | [First Bad Version](https://suvraneel.github.io/LeetCode/problems/278/#problem-statement) | Easy | [C++ — alternative 1](https://suvraneel.github.io/LeetCode/problems/278/#solution-1)<br>[C++ — alternative 2](https://suvraneel.github.io/LeetCode/problems/278/#solution-2)<br>[Java](https://suvraneel.github.io/LeetCode/problems/278/#solution-3) |
 | [279](https://leetcode.com/problems/perfect-squares/) | [Perfect Squares](https://suvraneel.github.io/LeetCode/problems/279/#problem-statement) | Medium | [C++](https://suvraneel.github.io/LeetCode/problems/279/#solution-1)<br>[Java](https://suvraneel.github.io/LeetCode/problems/279/#solution-2)<br>[Java — bottomUp](https://suvraneel.github.io/LeetCode/problems/279/#solution-3) |
 | [283](https://leetcode.com/problems/move-zeroes/) | [Move Zeroes](https://suvraneel.github.io/LeetCode/problems/283/#problem-statement) | Easy | [Java](https://suvraneel.github.io/LeetCode/problems/283/#solution-1) |
 | [287](https://leetcode.com/problems/find-the-duplicate-number/) | [Find the Duplicate Number](https://suvraneel.github.io/LeetCode/problems/287/#problem-statement) | Medium | — |
@@ -880,15 +880,3 @@ Each solution link opens a readable page with every submitted implementation and
 | [4048](https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-i/) | [Count Values with Equally Spaced Occurrences I](https://suvraneel.github.io/LeetCode/problems/4048/#problem-statement) | Easy | [Java](https://suvraneel.github.io/LeetCode/problems/4048/#solution-1) |
 | [4049](https://leetcode.com/problems/count-values-with-equally-spaced-occurrences-ii/) | [Count Values with Equally Spaced Occurrences II](https://suvraneel.github.io/LeetCode/problems/4049/#problem-statement) | Medium | [Java](https://suvraneel.github.io/LeetCode/problems/4049/#solution-1) |
 | [4050](https://leetcode.com/problems/minimum-days-to-score-exactly-n-points/) | [Minimum Days to Score Exactly N Points](https://suvraneel.github.io/LeetCode/problems/4050/#problem-statement) | Medium | [Java](https://suvraneel.github.io/LeetCode/problems/4050/#solution-1) |
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0278-first-bad-version](https://github.com/Suvraneel/LeetCode/tree/main/0278-first-bad-version/) | Easy |
-## Interactive
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0278-first-bad-version](https://github.com/Suvraneel/LeetCode/tree/main/0278-first-bad-version/) | Easy |
-<!---LeetCode Topics End-->
